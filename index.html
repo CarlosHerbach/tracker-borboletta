@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tracker — Hoja de Ruta 2026–2027</title>
+  <title>Tracker — Hoja de Ruta 2026–2027 (actualizado)</title>
   <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
   <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
   <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
@@ -36,25 +36,25 @@ const { useState, useEffect, useRef } = React;
 const ROADMAP = [
   { id:"mayo", month:"Mayo 2026", label:"Mes 0", subtitle:"Constitución y fundación", color:"#93c5d0",
     weeks:[
-      { id:"m-s1", week:"Semana 1", dates:"5-9 mayo", tasks:[
+      { id:"m-s1", week:"Semana 1", dates:"11-15 mayo", tasks:[
         {id:"m1t1",text:"Decidir nombre marca y verificar disponibilidad: INAPI, dominio .cl en NIC, handle Instagram, handle TikTok"},
         {id:"m1t2",text:"Constituir SpA en registrodeempresasysociedades.cl (Tu Empresa en un Día). Costo: $0–$30K"},
         {id:"m1t3",text:"Iniciar trámite pacto de socios con abogado"},
       ]},
-      { id:"m-s2", week:"Semana 2", dates:"12-16 mayo", tasks:[
+      { id:"m-s2", week:"Semana 2", dates:"18-22 mayo", tasks:[
         {id:"m2t1",text:"Iniciación de actividades en SII. Códigos CIIU: 141001+464100+478910+478990. Régimen: ProPyme 14D N°3"},
         {id:"m2t2",text:"Solicitar patente comercial Vitacura (microempresa familiar). Plazo: 5-15 días hábiles"},
         {id:"m2t3",text:"Abrir cuenta corriente empresa BCI Pyme o Itaú. Plazo: 5-7 días"},
         {id:"m2t4",text:"Presentar solicitud INAPI marca clase 25 (~$400K total)"},
       ]},
-      { id:"m-s3", week:"Semana 3", dates:"19-23 mayo", tasks:[
+      { id:"m-s3", week:"Semana 3", dates:"25-29 mayo", tasks:[
         {id:"m3t1",text:"Firmar pacto de socios notarial"},
         {id:"m3t2",text:"Contratar branding studio para identidad visual (logo + manual + paleta). Plazo: 4-6 semanas"},
         {id:"m3t3",text:"Habilitar boleta y factura electrónica SII + contratar Bsale ($30-60K/mes)"},
         {id:"m3t4",text:"Buscar y contratar contador externo ($100-150K/mes)"},
         {id:"m3t5",text:"Cerrar viaje a Lima (vuelos + hotel)"},
       ]},
-      { id:"m-s4", week:"Semana 4", dates:"26-30 mayo", tasks:[
+      { id:"m-s4", week:"Semana 4", dates:"2-5 junio", tasks:[
         {id:"m4t1",text:"Empezar diseño de los 35 SKUs con asesora de moda infantil (5-10 horas)"},
         {id:"m4t2",text:"Comprar prendas referencia (Bombonetti, Pili Carrera, Amaia) para llevar a Lima"},
         {id:"m4t3",text:"Preparar fichas técnicas y NDAs para talleres peruanos"},
@@ -64,25 +64,25 @@ const ROADMAP = [
   },
   { id:"junio", month:"Junio 2026", label:"Mes 1", subtitle:"Viaje a Lima + diseño", color:"#b5a8d4",
     weeks:[
-      { id:"j-s1", week:"Semana 1", dates:"2-6 junio", tasks:[
+      { id:"j-s1", week:"Semana 1", dates:"8-12 junio", tasks:[
         {id:"j1t1",text:"Cerrar diseño preliminar de 35 SKUs con asesora"},
         {id:"j1t2",text:"Confeccionar etiquetas textiles chilenas obligatorias (envío a Lima junto con moldes)"},
         {id:"j1t3",text:"Branding studio entregando primera versión"},
       ]},
-      { id:"j-s2", week:"✈ Semana 2 — VIAJE A LIMA", dates:"9-13 junio", highlight:true, tasks:[
+      { id:"j-s2", week:"✈ Semana 3 — VIAJE A LIMA", dates:"22-26 junio", highlight:true, tasks:[
         {id:"j2t1",text:"Día 1: Llegada + reconocimiento Miraflores/San Isidro"},
         {id:"j2t2",text:"Día 2: Gamarra (3 talleres + 2 proveedores telas)"},
         {id:"j2t3",text:"Día 3: Talleres boutique Lince/San Isidro + telas finas"},
         {id:"j2t4",text:"Día 4: Negociación + firma de muestras con taller finalista"},
         {id:"j2t5",text:"Día 5: Cierre + visita boutiques referencia + regreso"},
       ]},
-      { id:"j-s3", week:"Semana 3", dates:"16-20 junio", tasks:[
+      { id:"j-s3", week:"Semana 4", dates:"29 jun - 3 jul", tasks:[
         {id:"j3t1",text:"Recibir muestras desde Lima por DHL (~3-5 días después del viaje)"},
         {id:"j3t2",text:"Revisar y aprobar/ajustar muestras"},
         {id:"j3t3",text:"Pagar anticipo 40% a taller vía Wise (~$6M CLP por 1.200 ud)"},
         {id:"j3t4",text:"Cerrar branding final"},
       ]},
-      { id:"j-s4", week:"Semana 4", dates:"23-27 junio", tasks:[
+      { id:"j-s4", week:"Semana 5", dates:"6-10 julio", tasks:[
         {id:"j4t1",text:"Producción arranca formalmente en Lima"},
         {id:"j4t2",text:"Empezar a construir tienda Shopify (tema premium contratado)"},
         {id:"j4t3",text:"Activar Webpay con Transbank (7-15 días hábiles)"},
@@ -90,41 +90,41 @@ const ROADMAP = [
       ]},
     ]
   },
-  { id:"julio", month:"Julio 2026", label:"Mes 2", subtitle:"Setup digital + contenido", color:"#f0c9a0",
+  { id:"julio", month:"Julio - Agosto 2026", label:"Mes 2", subtitle:"Setup digital + contenido", color:"#f0c9a0",
     weeks:[
-      { id:"jul-s1", week:"Todo el mes", dates:"julio", tasks:[
+      { id:"jul-s1", week:"Todo el período", dates:"julio - agosto", tasks:[
         {id:"jul1",text:"Web Shopify 80% lista (productos sin foto aún, copy preparado)"},
         {id:"jul2",text:"WhatsApp Business configurado con catálogo y respuestas automáticas"},
-        {id:"jul3",text:"Generar contenido teaser en IG: mood, paleta, behind-the-scenes. Meta: 800-1.500 seguidores genuinos para octubre"},
+        {id:"jul3",text:"Generar contenido teaser en IG: mood, paleta, behind-the-scenes. Meta: 800-1.500 seguidores genuinos para noviembre"},
         {id:"jul4",text:"Conseguir modelos infantiles (sobrinos, hijos de amigas, agencia chica)"},
         {id:"jul5",text:"Pre-producción sesión foto (locaciones, props, styling)"},
         {id:"jul6",text:"Seguimiento aprobación INAPI (plazo normal 5-6 meses desde mayo)"},
       ]},
     ]
   },
-  { id:"agosto", month:"Agosto 2026", label:"Mes 3", subtitle:"Llegada de producción + fotos", color:"#a8cdb5",
+  { id:"agosto", month:"Septiembre 2026", label:"Mes 3", subtitle:"Llegada de producción + fotos", color:"#a8cdb5",
     weeks:[
-      { id:"ag-s1", week:"Semana 1", dates:"inicio agosto", tasks:[
+      { id:"ag-s1", week:"Semana 1", dates:"inicio septiembre", tasks:[
         {id:"ag1t1",text:"Pagar saldo 60% a taller Lima vía Wise (~$8,8M CLP)"},
         {id:"ag1t2",text:"Coordinar DHL Express o carga consolidada Lima-Santiago"},
         {id:"ag1t3",text:"Agente de aduana tramitando DIN con certificado origen ALC Chile-Perú"},
       ]},
-      { id:"ag-s23", week:"Semanas 2-3", dates:"mediados agosto", tasks:[
+      { id:"ag-s23", week:"Semanas 2-3", dates:"mediados septiembre", tasks:[
         {id:"ag2t1",text:"Llega producción a bodega. Inspección física de las 1.200 unidades"},
         {id:"ag2t2",text:"Sesión fotográfica — 2-3 días de shooting, 35 SKUs × 4 fotos cada uno"},
         {id:"ag2t3",text:"Edición de fotos"},
         {id:"ag2t4",text:"Carga masiva de productos en Shopify"},
       ]},
-      { id:"ag-s4", week:"Semana 4", dates:"fin agosto", tasks:[
+      { id:"ag-s4", week:"Semana 4", dates:"fin septiembre", tasks:[
         {id:"ag3t1",text:"Tienda Shopify lista al 100%"},
         {id:"ag3t2",text:"Comunicación a base de embajadoras (30-50 mamás cercanas con regalo en mano)"},
         {id:"ag3t3",text:"Activación Meta Ads ($100-150K) para retargeting de visitantes web"},
       ]},
     ]
   },
-  { id:"sep", month:"Septiembre 2026", label:"Mes 4", subtitle:"Soft launch", color:"#f2a8a8",
+  { id:"sep", month:"Octubre 2026", label:"Mes 4", subtitle:"Soft launch", color:"#f2a8a8",
     weeks:[
-      { id:"sep-s1", week:"Todo el mes", dates:"septiembre", tasks:[
+      { id:"sep-s1", week:"Todo el mes", dates:"octubre", tasks:[
         {id:"sep1",text:"Lanzamiento privado a círculo cercano: familia, amigas, 30-50 embajadoras"},
         {id:"sep2",text:"Primeras ventas — proyección: 30-50 unidades en el mes"},
         {id:"sep3",text:"Feedback real → ajustes en descripción de producto, tallaje, packaging"},
@@ -133,10 +133,10 @@ const ROADMAP = [
       ]},
     ]
   },
-  { id:"oct", month:"Octubre 2026", label:"Mes 5", subtitle:"Lanzamiento oficial + primera feria", color:"#f5c9a3",
+  { id:"oct", month:"Noviembre 2026", label:"Mes 5", subtitle:"Lanzamiento oficial + primera feria", color:"#f5c9a3",
     weeks:[
-      { id:"oct-s1", week:"Todo el mes", dates:"octubre", tasks:[
-        {id:"oct1",text:"🚀 LANZAMIENTO PÚBLICO — primera semana de octubre"},
+      { id:"oct-s1", week:"Todo el mes", dates:"noviembre", tasks:[
+        {id:"oct1",text:"🚀 LANZAMIENTO PÚBLICO — primera semana de noviembre"},
         {id:"oct2",text:"Activación Meta Ads completa ($200K/mes) — Vitacura / Las Condes / Lo Barnechea"},
         {id:"oct3",text:"PRIMERA FERIA DE DISEÑO segunda quincena (Knockout Market / Mercado Manos / Casacostanera Diseña). Costo $600K. Meta: 180 unidades"},
         {id:"oct4",text:"Comunicación con embajadoras para que reposten"},
@@ -144,33 +144,33 @@ const ROADMAP = [
       ]},
     ]
   },
-  { id:"nov", month:"Noviembre 2026", label:"Mes 6", subtitle:"Pre-Navidad", color:"#f0b8cc",
+  { id:"nov", month:"Diciembre 2026", label:"Mes 6", subtitle:"Pre-temporada verano + Navidad", color:"#f0b8cc",
     weeks:[
-      { id:"nov-s1", week:"Todo el mes", dates:"noviembre", tasks:[
-        {id:"nov1",text:"Sin pop-up ni feria — acumular stock para diciembre"},
-        {id:"nov2",text:"IG intensivo: regalos navideños, gift guides, sets para regalar"},
-        {id:"nov3",text:"Lanzar packaging especial Navidad (bolsa con cinta, tarjeta personalizada)"},
-        {id:"nov4",text:"Comunicación de plazos de envío para Navidad. Proyección: 130-150 unidades"},
+      { id:"nov-s1", week:"Todo el mes", dates:"diciembre", tasks:[
+        {id:"nov1",text:"Sin pop-up ni feria — acumular stock para enero"},
+        {id:"nov2",text:"IG intensivo: colección verano, gift guides, sets para regalar"},
+        {id:"nov3",text:"Lanzar packaging especial (bolsa con cinta, tarjeta personalizada)"},
+        {id:"nov4",text:"Aprovechar demanda navideña online. Proyección: 130-150 unidades"},
       ]},
     ]
   },
-  { id:"dic", month:"Diciembre 2026", label:"Mes 7", subtitle:"POP-UP Casacostanera + Navidad", color:"#c9a8b8",
+  { id:"dic", month:"Enero 2027", label:"Mes 7", subtitle:"POP-UP Casacostanera + verano", color:"#c9a8b8",
     weeks:[
-      { id:"dic-s1", week:"Todo el mes", dates:"diciembre", tasks:[
-        {id:"dic1",text:"🏬 POP-UP CASACOSTANERA (1-14 dic). Costo $3,5M. Meta: 450 unidades"},
+      { id:"dic-s1", week:"Todo el mes", dates:"enero 2027", tasks:[
+        {id:"dic1",text:"🏬 POP-UP CASACOSTANERA (primera quincena enero). Costo $3,5M. Meta: 450 unidades"},
         {id:"dic2",text:"Logística: persona de apoyo por boleta (~$400K por 14 días)"},
-        {id:"dic3",text:"Última semana: envíos online intensos (deadline despacho Santiago 22 dic)"},
+        {id:"dic3",text:"Segunda quincena: envíos online intensos + reposición de tallas agotadas"},
         {id:"dic4",text:"Proyección total mes: 250-450 unidades"},
       ]},
     ]
   },
-  { id:"ene", month:"Enero 2027", label:"Mes 8", subtitle:"Cierre primera temporada", color:"#afc4d8",
+  { id:"ene", month:"Febrero 2027", label:"Mes 8", subtitle:"Cierre primera temporada", color:"#afc4d8",
     weeks:[
-      { id:"ene-s1", week:"Todo el mes", dates:"enero", tasks:[
+      { id:"ene-s1", week:"Todo el mes", dates:"febrero 2027", tasks:[
         {id:"ene1",text:"Análisis de venta: ¿qué SKUs vendieron, cuáles no?"},
-        {id:"ene2",text:"Decisión sobre reposición para febrero (criterio: <30% vendido = no reponer)"},
+        {id:"ene2",text:"Decisión sobre reposición (criterio: <30% vendido = no reponer)"},
         {id:"ene3",text:"Si reposición: orden a Lima con llegada marzo (200-300 ud)"},
-        {id:"ene4",text:"Empezar diseño colección Otoño-Invierno 2027 (lanzamiento marzo)"},
+        {id:"ene4",text:"Empezar diseño colección Otoño-Invierno 2027 (lanzamiento abril)"},
       ]},
     ]
   },
@@ -287,7 +287,7 @@ function App() {
                 Hoja de Ruta
               </div>
               <div style={{ fontSize:20, fontWeight:700, letterSpacing:"-0.3px" }}>
-                Mayo 2026 – Enero 2027
+                Mayo 2026 – Febrero 2027
               </div>
             </div>
             <div style={{ display:"flex", gap:6 }}>
